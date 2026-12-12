@@ -31,4 +31,4 @@ Application of Bayesian neural operators to the risk-averse optimal design of th
 
 Each application directory contains application-specific implementations and documentation for data generation, Bayesian neural operator training, residual-informed error estimation, Gaussian process learning, and the corresponding downstream prediction, inference, or optimization tasks.
 
-Refer to the README within each application directory for software requirements and execution instructions.
+

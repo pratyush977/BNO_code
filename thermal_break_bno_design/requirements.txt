@@ -1,4 +1,0 @@
-numpy
-scipy
-torch>=2.0
-# Install legacy FEniCS/DOLFIN, FIAT, PETSc/MUMPS and hIPPYlib 3.1 separately.

@@ -1,6 +1,6 @@
 # Bayesian Inference of Tumor Growth using RI-BNO
 
-This repository implements a residual-informed Bayesian neural operator (RI-BNO) framework for inferring spatially varying tumor mobility ($D$) and proliferation ($G$) from MRI-derived tumor observations. The workflow consists of generating finite element (FE) solutions, training preliminary neural operators, estimating their errors using PDE residuals, learning the inadequacy with a Gaussian process (GP), and training the final RI-BNO. Bayesian inversion is then performed using FE, vanilla BNO (vBNO), and RI-BNO to obtain and compare maximum a posteriori (MAP) estimates.
+This repository implements a residual-informed Bayesian neural operator (RI-BNO) framework for inferring spatially varying tumor mobility ($D$) and proliferation ($G$) from MRI-derived tumor observations. The workflow consists of generating finite element (FE) solutions, training preliminary neural operators, estimating their errors using PDE residuals, learning the inadequacy with a Gaussian process (GP), and training the final RI-BNO. Bayesian inversion is then performed using FE, vanilla BNO (vBNO), and RI-BNO. The MRI data for BraTS dataset is avaliable at : https://www.med.upenn.edu/cbica/brats2019/data.html
 
 ## Requirements
 

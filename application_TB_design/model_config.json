@@ -1,0 +1,28 @@
+{
+  "H": [
+    81059.0,
+    81059.0,
+    81059.0
+  ],
+  "theta_hot": 1.0,
+  "theta_cold": 0.0,
+  "coupling": 1.0,
+  "debond_length": 0.0,
+  "solid_share": 0.5,
+  "displacement_top_left": [
+    -0.0070710678118654745,
+    0.0070710678118654745,
+    0.0
+  ],
+  "displacement_top_right": [
+    0.0021213203435596424,
+    0.0021213203435596424,
+    0.0
+  ],
+  "displacement_bottom_right": [
+    0.0070710678118654745,
+    -0.0070710678118654745,
+    0.0
+  ],
+  "phase_weighted_stress": false
+}

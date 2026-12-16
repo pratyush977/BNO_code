@@ -1,6 +1,6 @@
 # Risk-Averse Design of Fiber-Reinforced Aerogel Thermal Breaks
 
-This application implements FE-, vanilla Bayesian neural operator (vBNO)-, and residual-informed Bayesian neural operator (RI-BNO)-based design for the six-field thermomechanical mixture problem in Example 3 of *Residual-informed Bayesian neural operators for reliable model-based decisions*. The workflow generates FE snapshots around a uniform nominal design, constructs active-subspace (AS) and joint POD bases, trains the preliminary BNO, learns its inadequacy from coupled residual linearizations using sparse variational Gaussian processes (GPs), and trains the final RI-BNO. All three forward models can then be used in risk-averse Newton–CG design; optimized designs are assessed on common independent FE validation samples.
+This application implements FE-, vanilla Bayesian neural operator (vBNO)-, and residual-informed Bayesian neural operator (RI-BNO)-based design for the six-field thermomechanical mixture problem. The workflow generates FE snapshots around a uniform nominal design, constructs active-subspace (AS) and joint POD bases, trains the preliminary BNO, learns its inadequacy from coupled residual linearizations using sparse variational Gaussian processes (GPs), and trains the final RI-BNO. All three forward models can then be used in risk-averse Newton–CG design; optimized designs are assessed on common independent FE validation samples.
 
 ## Repository files
 
@@ -34,7 +34,6 @@ This application implements FE-, vanilla Bayesian neural operator (vBNO)-, and r
 
 Python 3.10+ with legacy FEniCS/DOLFIN (2019.1), FIAT, MUMPS, and hIPPYlib for FE computations and reduced-space Newton–CG; NumPy, SciPy, and PyTorch 2.x for training and surrogate evaluation. CUDA is optional. This implementation uses serial FE coefficient ordering; the original study's parallel MPI runtime is not reproduced by this package.
 
-Provide the original `mesh_hole.xdmf` and associated HDF5 mesh data (641,880 linear tetrahedra in the study). **Before running, calibrate the unspecified physical inputs in `model_config.json`**; see [MANUSCRIPT_ALIGNMENT.md](MANUSCRIPT_ALIGNMENT.md). All data and checkpoints must be regenerated because the physical model and reduction artifacts have changed.
 
 ## Running the workflow
 

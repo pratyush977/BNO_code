@@ -1,6 +1,6 @@
 # Bayesian inference of tumor growth using RI-BNO
 
-This repository implements the MRI inference example of *Residual-informed Bayesian neural operators for reliable model-based decisions*. Generate synthetic finite-element (FE) trajectories, train preliminary neural operators, construct residual-informed error observations, learn inadequacy with a Gaussian process (GP), and train the final RI-BNO. Infer spatially varying mobility and proliferation using FE, vanilla BNO (vBNO), or RI-BNO, then sample their parameter posteriors using gpCN.
+This repository implements the MRI inference example. Generate synthetic finite-element (FE) trajectories, train preliminary neural operators, construct residual-informed error observations, learn inadequacy with a Gaussian process (GP), and train the final RI-BNO. Infer spatially varying mobility and proliferation using FE, vanilla BNO (vBNO), or RI-BNO, then sample their parameter posteriors using gpCN.
 
 ## Requirements
 
@@ -12,7 +12,6 @@ pip install numpy scipy torch matplotlib opencv-python-headless pytest
 
 Use one MPI rank for FE computations. Prepare registered BraTS-derived masks (see [BraTS 2019](https://www.med.upenn.edu/cbica/brats2019/data.html)) and the common synthetic training geometry. Coordinates must be in mm; supply the actual in-plane image spacing instead of assuming 1 mm/pixel. Use `--device cuda` for compatible learning/inversion stages if available. Run from this directory.
 
-**Important:** This is a manuscript-aligned reference implementation, not a verified reproduction of all reported results. The FE solver uses P2 states and P1 parameters, but the current ML and observation interfaces use vertex-sampled outputs. See [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md) for remaining differences and configuration choices. Regenerate training data and checkpoints; do not mix old archives with the revised workflow.
 
 ## Files and execution
 
@@ -158,12 +157,6 @@ python mcmc_tumor_surrogate.py --model ribno \
     --map-result inversion_ribno/map_estimate.npz --output-dir mcmc_ribno
 ```
 
-The default gpCN step size is 0.2, with 1,000 burn-in iterations, convergence checks beginning at 5,000 total iterations and a configurable cap. Keep `--weight-samples` and `--weight-seed` consistent between surrogate MAP and MCMC.
 
-## Tests
 
-`test_gpcn.py` and `test_manuscript_alignment.py` provide small numerical regression tests. The FE Hessian test requires legacy DOLFIN.
 
-```bash
-pytest -q test_gpcn.py test_manuscript_alignment.py
-```

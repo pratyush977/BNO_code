@@ -45,7 +45,7 @@ For GPU runs, use a PyTorch build compatible with the installed NVIDIA driver an
 
 ## License
 
-The original repository code is distributed under the [MIT License](LICENSE). Third-party software and any incorporated third-party code retain their respective licenses. MRI data are not covered by the MIT License and remain subject to the BraTS data-use terms.
+The original repository code is distributed under the [MIT License](LICENSE). Third-party software and any incorporated third-party code retain their respective licenses.
 
 ## Citation
 
